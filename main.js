@@ -280,6 +280,7 @@ if(isProject){
     const sections=[...page.querySelectorAll('.case-text:has(.section-chip)')].sort((a,b)=>parseFloat(a.style.top)-parseFloat(b.style.top));
     const shots=[...page.querySelectorAll('.visual-shot')].slice(1);
     const heading=page.querySelector('.hypotheses');
+    if (!heading || !page.isConnected) return;
     let y=heading.offsetTop+heading.offsetHeight+60;
     let shotIndex=0;
     sections.forEach((section,index)=>{

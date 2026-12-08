@@ -81,7 +81,7 @@
 .case129-notification time{font-size:15px;color:#4d4d4d;align-self:flex-start;white-space:nowrap}
 .case129-footer{width:445px}
 .case129-footer p{font-size:32px;line-height:36px;color:#10000e}
-.case129-footer a{position:relative;top:-8px;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;margin-left:8px;padding:2px 12px;border-radius:300px;background:#fdd7f7}
+.case129-footer a{position:relative;top:-3px;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;margin-left:8px;padding:2px 12px;border-radius:300px;background:#fdd7f7}
 .case129-footer img{display:block;width:28px;height:28px}
 @media(max-width:700px){.project.case129{display:none}}
 @media(min-width:701px) and (max-width:1279px){.project.case129{transform:scale(calc(100vw / 1280px));transform-origin:top left;margin:0 0 calc((100vw / 1280px - 1)*11520px) 0}}

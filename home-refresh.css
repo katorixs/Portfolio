@@ -221,7 +221,7 @@
 
 /* Footer layout from Figma frame 81:143. */
 .home-v2 .home-footer p{width:445px;font-size:32px;line-height:36px}
-.home-v2 .footer-bubble{position:absolute;left:251px;top:39px;width:52px;height:32px;padding:2px 12px;transform:none}
+.home-v2 .footer-bubble{position:absolute;left:255.8px;top:39px;width:52px;height:32px;padding:2px 12px;transform:none}
 .home-v2 .footer-bubble img{width:28px;height:28px}
 @media(max-width:700px){
  .home-v2 .home-footer p{width:min(100%,300px);font-size:24px;line-height:29px}
@@ -453,9 +453,48 @@
 /* Fit the 1280px desktop composition into the first desktop widths. */
 @media(min-width:1200px) and (max-width:1279px){
  .home.home-v2{zoom:calc(100vw / 1280px)}
+ .home-v2 .footer-bubble{left:calc(272.87px - 1.333vw)}
 }
 
 @media(min-width:701px) and (max-width:1199px){
  .home-v2 .home-star-trigger.is-open+.home-star-hint{opacity:1;visibility:visible;transform:translateY(0)}
  .home-v2 .home-star-trigger:not(.is-open)+.home-star-hint{opacity:0;visibility:hidden;transform:translateY(8px)}
 }
+
+/* Two additional live sites beneath the Dodo case. */
+.home.home-v2{height:2730px!important}
+.home-v2 .home-extra-projects{position:absolute;left:30px;top:1700px;width:1220px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.home-v2 .home-extra-project{display:block;min-width:0;color:#10000e;text-decoration:none}
+.home-v2 .home-extra-cover{display:block;aspect-ratio:1440/780;overflow:hidden;border-radius:20px;background:#eee3d7}
+.home-v2 .home-extra-cover>img{display:block;width:100%;height:100%;object-fit:cover}
+.home-v2 .home-extra-cover--pending{display:flex;align-items:center;justify-content:center;background:#f3eef8;color:#352641;font-size:clamp(28px,4vw,48px);font-weight:400}
+.home-v2 .home-extra-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px;border-bottom:1px solid #e8e8e8}
+.home-v2 .home-extra-caption>span{display:flex;flex-direction:column;gap:2px}
+.home-v2 .home-extra-caption .home-extra-caption-leading{flex-direction:row;align-items:center;gap:12px}
+.home-v2 .home-extra-caption-leading>span{display:flex;flex-direction:column;gap:2px}
+.home-v2 .home-extra-logo{display:block;width:40px;height:40px;object-fit:contain;flex:none}
+.home-v2 .home-extra-caption strong{font-size:20px;line-height:26px;font-weight:500}
+.home-v2 .home-extra-caption small{font-size:16px;line-height:20px;color:#919191;font-weight:300}
+.home-v2 .home-extra-caption>img{width:42px;height:42px;transition:transform .25s ease}
+.home-v2 .home-extra-project:hover .home-extra-caption>img,.home-v2 .home-extra-project:focus-visible .home-extra-caption>img{transform:translate(2px,-2px)}
+.home-v2 .home-extra-project:hover .home-extra-cover>img,.home-v2 .home-extra-project:focus-visible .home-extra-cover>img{transform:scale(1.025)}
+.home-v2 .home-extra-cover>img{transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.home-v2 .home-footer{top:2547px!important}
+@media(min-width:701px) and (max-width:1199px){
+ .home.home-v2{display:flex;flex-direction:column;height:auto!important}
+ .home-v2 .home-extra-projects{position:relative;left:auto;top:auto;width:100%;margin-top:60px}
+ .home-v2 .home-footer{top:auto!important;margin-top:100px}
+}
+@media(max-width:900px){.home-v2 .home-extra-projects{grid-template-columns:1fr}}
+@media(max-width:700px){
+ .home.home-v2{height:auto!important}
+ .home-v2 .home-extra-projects{position:relative;left:auto;top:auto;width:calc(100% - 32px);margin:24px 16px 0;gap:28px;flex:none}
+ .home-v2 .home-extra-cover{border-radius:20px}
+ .home-v2 .home-extra-caption{min-height:56px}
+ .home-v2 .home-extra-caption strong{font-size:14px;line-height:17px}
+ .home-v2 .home-extra-caption small{font-size:12px;line-height:15px}
+ .home-v2 .home-extra-caption>img{width:24px;height:24px}
+ .home-v2 .home-extra-logo{width:32px;height:32px}
+ .home-v2 .home-footer{top:auto!important;margin-top:60px}
+}
+@media(prefers-reduced-motion:reduce){.home-v2 .home-extra-cover>img,.home-v2 .home-extra-caption>img{transition:none}}
